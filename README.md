@@ -18,18 +18,16 @@ A simple tool to pick and return a random image from the given github repo folde
 
 ### Serve
 
-```py
-# using gunicorn
-gunicorn --bind 127.0.0.1:5000 app:app
-
-# using waitress
-waitress-serve --listen=127.0.0.1:5000 app:app
+```bash
+# Run locally
+cargo run
 ```
 
 ### Deploy
 
-```py
+```bash
 # using fly.io
-
-flyctl deploy
+fly deploy
 ```
+
+The original Python implementation has been moved to the `legacy/` directory.

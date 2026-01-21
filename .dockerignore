@@ -1,3 +1,4 @@
 # flyctl launch added from .gitignore
 **\__pycache__
-**\_other
+**\_othertarget/
+legacy/
